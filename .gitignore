@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# SOLIDWORKS lock and backup files
+~$*
+*.bak
+*.SLDASM.bak
+*.SLDPRT.bak
+swxJRNL.*
